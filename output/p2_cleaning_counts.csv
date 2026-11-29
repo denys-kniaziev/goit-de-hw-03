@@ -1,0 +1,4 @@
+dataset,rows_before,rows_after,rows_removed
+products,50,47,3
+purchases,200,195,5
+users,100,95,5

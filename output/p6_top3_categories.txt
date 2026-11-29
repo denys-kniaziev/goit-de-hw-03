@@ -1,0 +1,10 @@
+6. Top 3 categories by spending share, age 18-25
+
+Top three
++-----------+--------------+-------------------+
+|category   |total_spending|spending_percentage|
++-----------+--------------+-------------------+
+|Home       |361.10        |29.90              |
+|Sports     |310.50        |25.71              |
+|Electronics|249.60        |20.67              |
++-----------+--------------+-------------------+
